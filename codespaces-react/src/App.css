@@ -1,0 +1,59 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	padding: 20px;
+}
+
+.genre-select {
+	max-width: 320px;
+	position: relative;
+}
+
+.genre-label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.genre-input {
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	box-sizing: border-box;
+}
+
+.genre-dropdown {
+	position: absolute;
+	left: 0;
+	right: 0;
+	margin-top: 6px;
+	background: #fff;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	max-height: 160px;
+	overflow: auto;
+	list-style: none;
+	padding: 6px 0;
+	box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+	z-index: 20;
+}
+
+.genre-dropdown li {
+	padding: 6px 12px;
+	cursor: pointer;
+}
+
+.genre-dropdown li.highlight {
+	background: #007bff;
+	color: #fff;
+}
+
+.genre-display {
+	margin-top: 10px;
+}
+
+.no-results {
+	padding: 6px 12px;
+	color: #666;
+}
+
